@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Para Você, Taíze 💖</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <nav class="menu">
+    <ul>
+      <li><a href="#inicio">💖 Início</a></li>
+      <li><a href="#mensagens">🌸 Mensagens</a></li>
+      <li><a href="#cartas">💌 Cartas</a></li>
+      <li><a href="#surpresa">🎁 Surpresa</a></li>
+      <li><a href="#final">✨ Final</a></li>
+    </ul>
+  </nav>
+
+  <div class="container">
+    <!-- Início -->
+    <section id="inicio" class="secao inicio">
+      <h1>💖 Oi, Taíze! 💖</h1>
+      <p>Este cantinho mágico é só para te ver sorrir ✨</p>
+      <button class="btn-coracao" onclick="soltarCoracoes()">Enviar Corações 💖</button>
+    </section>
+
+    <!-- Mensagens -->
+    <section id="mensagens" class="secao mensagens">
+      <h2>Mensagem para você 🌸</h2>
+      <p id="mensagemAleatoria" class="mensagem-texto"></p>
+      <div class="botoes">
+        <button class="btn-roxo" onclick="novaMensagem()">Outra Mensagem</button>
+        <button class="btn-roxo" onclick="soltarCoracoes()">Enviar Corações 💖</button>
+      </div>
+    </section>
+
+    <!-- Cartas -->
+   <section id="cartas" class="secao glass fade-in">
+  <h2>Abra as cartinhas 💌</h2>
+  <div class="cartas-container">
+    <div class="carta" onclick="abrirCarta(this)">
+      <div class="frente">💌</div>
+      <div class="verso">Você é incrível, Taíze! ❤️</div>
+    </div>
+    <div class="carta" onclick="abrirCarta(this)">
+      <div class="frente">💌</div>
+      <div class="verso">Seu sorriso ilumina o dia de todos ❤️</div>
+    </div>
+    <div class="carta" onclick="abrirCarta(this)">
+      <div class="frente">💌</div>
+      <div class="verso">Você torna tudo mais bonito ❤️</div>
+    </div>
+    <div class="carta" onclick="abrirCarta(this)">
+      <div class="frente">💌</div>
+      <div class="verso">Seu Sorriso é Lindo ❤️</div>
+    </div>
+    <div class="carta" onclick="abrirCarta(this)">
+      <div class="frente">💌</div>
+      <div class="verso">Nunca esqueça: você é especial ❤️</div>
+    </div>
+    <div class="carta" onclick="abrirCarta(this)">
+      <div class="frente">💌</div>
+      <div class="verso">Com você, tudo é mágico ❤️</div>
+    </div>
+  </div>
+  <button onclick="abrirTodasCartas()">Abrir Todas</button>
+</section>
+
+    <!-- Surpresa -->
+    <section id="surpresa" class="secao surpresa">
+      <h2>Quer uma surpresa? 🎁</h2>
+      <p id="textoSurpresa">Clique no botão e prepare-se para sorrir!</p>
+      <div class="botoes">
+        <button class="btn-rosa" onclick="mostrarSurpresa()">Abrir Surpresa</button>
+        <button class="btn-rosa" onclick="novaMensagem()">Mensagem Aleatória</button>
+        <button class="btn-rosa" onclick="soltarCoracoes()">Enviar Corações 💖</button>
+      </div>
+    </section>
+
+    <!-- Mensagem Final -->
+    <section id="final" class="secao final">
+      <h2>✨ Taíze, você é maravilhosa! ✨</h2>
+      <p>Obrigado por existir e deixar o mundo mais bonito 💖</p>
+      <button class="btn-coracao" onclick="soltarCoracoes()">Mais Corações 💕</button>
+    </section>
+
+    <footer>
+      <p>Feito com ❤️ e Dedicação só para você, Taíze!</p>
+    </footer>
+  </div>
+
+  <!-- Corações flutuantes -->
+  <div id="coracoes"></div>
+
+  <!-- Popup Surpresa -->
+  <div class="popup" id="popup">
+    <div class="popup-content">
+      <h2>🎉 Surpresa, Taíze! 🎉</h2>
+      <p id="textoPopup">Você é maravilhosa, única e muito especial 💖</p>
+      <button class="btn-fechar" onclick="fecharPopup()">Fechar</button>
+    </div>
+  </div>
+
+  <script src="mensagens.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
